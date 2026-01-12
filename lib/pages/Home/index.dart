@@ -4,6 +4,7 @@ import 'package:xiaoshuang_medical_assistant/components/Home/HmHot.dart';
 import 'package:xiaoshuang_medical_assistant/components/Home/HmMoreList.dart';
 import 'package:xiaoshuang_medical_assistant/components/Home/HmSlider.dart';
 import 'package:xiaoshuang_medical_assistant/components/Home/HmSuggestion.dart';
+import 'package:xiaoshuang_medical_assistant/viewmodels/home.dart';
 
 class HomeView extends StatefulWidget {
   HomeView({Key? key}) : super(key: key);
@@ -12,11 +13,16 @@ class HomeView extends StatefulWidget {
   _HomeViewStateState createState() => _HomeViewStateState();
 }
 
-class _HomeViewStateState extends State<HomeView> {     
+class _HomeViewStateState extends State<HomeView> {  
+  final List<BannerItem> _banners = [
+    BannerItem(id: '1', imageUrl: 'https://yjy-teach-oss.oss-cn-beijing.aliyuncs.com/meituan/1.jpg'),
+    BannerItem(id: '2', imageUrl: 'https://yjy-teach-oss.oss-cn-beijing.aliyuncs.com/meituan/2.png'),
+    BannerItem(id: '3', imageUrl: 'https://yjy-teach-oss.oss-cn-beijing.aliyuncs.com/meituan/3.jpg'),
+  ];
 
   List<Widget> _getChildren(){
     return [
-      SliverToBoxAdapter(child: Hmslider()),
+      SliverToBoxAdapter(child: Hmslider(bannerlist: _banners)),
       SliverToBoxAdapter(child: SizedBox(height: 10)),
       SliverToBoxAdapter(child: Hmcategory()),
       SliverToBoxAdapter(child: SizedBox(height: 10)),
