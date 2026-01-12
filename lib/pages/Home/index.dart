@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:xiaoshuang_medical_assistant/api/home.dart';
 import 'package:xiaoshuang_medical_assistant/components/Home/HmCategory.dart';
 import 'package:xiaoshuang_medical_assistant/components/Home/HmHot.dart';
 import 'package:xiaoshuang_medical_assistant/components/Home/HmMoreList.dart';
@@ -14,7 +15,7 @@ class HomeView extends StatefulWidget {
 }
 
 class _HomeViewStateState extends State<HomeView> {  
-  final List<BannerItem> _banners = [
+  List<BannerItem> _banners = [
     BannerItem(id: '1', imageUrl: 'https://yjy-teach-oss.oss-cn-beijing.aliyuncs.com/meituan/1.jpg'),
     BannerItem(id: '2', imageUrl: 'https://yjy-teach-oss.oss-cn-beijing.aliyuncs.com/meituan/2.png'),
     BannerItem(id: '3', imageUrl: 'https://yjy-teach-oss.oss-cn-beijing.aliyuncs.com/meituan/3.jpg'),
@@ -37,6 +38,18 @@ class _HomeViewStateState extends State<HomeView> {
       )),
       Hmmorelist(),
     ];
+  }
+
+  @override
+  void initState() {
+    // TODO: implement initState
+    super.initState();
+    getBannerList();
+  }
+
+  getBannerList() async{
+    // _banners= await getBannerListApi();
+    setState(() {});
   }
 
   @override
