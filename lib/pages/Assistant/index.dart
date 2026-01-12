@@ -10,8 +10,13 @@ class AssistantView extends StatefulWidget {
 class _AssistantViewStateState extends State<AssistantView> {     
   @override
   Widget build(BuildContext context) {
-    return Center(
-       child: Text("智能体"),
+    return Container(
+      alignment: Alignment.center,
+       child: Flex(
+          direction: Axis.horizontal,
+          children:[
+            
+          ]),
     );
   }
 }

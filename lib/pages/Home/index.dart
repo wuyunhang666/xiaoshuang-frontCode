@@ -1,4 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:xiaoshuang_medical_assistant/components/Home/HmCategory.dart';
+import 'package:xiaoshuang_medical_assistant/components/Home/HmHot.dart';
+import 'package:xiaoshuang_medical_assistant/components/Home/HmMoreList.dart';
+import 'package:xiaoshuang_medical_assistant/components/Home/HmSlider.dart';
+import 'package:xiaoshuang_medical_assistant/components/Home/HmSuggestion.dart';
 
 class HomeView extends StatefulWidget {
   HomeView({Key? key}) : super(key: key);
@@ -8,10 +13,30 @@ class HomeView extends StatefulWidget {
 }
 
 class _HomeViewStateState extends State<HomeView> {     
+
+  List<Widget> _getChildren(){
+    return [
+      SliverToBoxAdapter(child: Hmslider()),
+      SliverToBoxAdapter(child: SizedBox(height: 10)),
+      SliverToBoxAdapter(child: Hmcategory()),
+      SliverToBoxAdapter(child: SizedBox(height: 10)),
+      SliverToBoxAdapter(child: Hmsuggestion()),
+      SliverToBoxAdapter(child: Flex(
+        direction: Axis.horizontal,
+        children: [
+          Expanded(child: Hmhot()),
+          SizedBox(width: 10,),
+          Expanded(child: Hmhot()),
+        ],
+      )),
+      Hmmorelist(),
+    ];
+  }
+
   @override
   Widget build(BuildContext context) {
-    return Center(
-       child: Text("首页"),
+    return CustomScrollView(
+      slivers:_getChildren(),
     );
   }
 }
