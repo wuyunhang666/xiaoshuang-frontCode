@@ -1,5 +1,5 @@
 name: xiaoshuang_medical_assistant
-description: "A new Flutter project."
+description: "小双医疗助手"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -36,6 +36,11 @@ dependencies:
   cupertino_icons: ^1.0.8
   carousel_slider: ^5.1.1
   dio: ^5.9.0
+  uuid: ^3.0.7
+  shared_preferences: ^2.2.2
+  html: ^0.15.6
+  flutter_widget_from_html: ^0.17.0
+  flutter_html: ^3.0.0-beta.2
 
 dev_dependencies:
   flutter_test:
