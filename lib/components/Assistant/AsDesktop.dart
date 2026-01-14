@@ -28,7 +28,7 @@ class _DesktopSidebarState extends State<DesktopSidebar> {
 Widget getSidebar(){
   return Column(
     children: [
-      Image.asset('assets/images/logo.png', width: 160, height: 160),
+      Image.asset('lib/assets/logo.png', width: 160, height: 160),
       SizedBox(height: 10),
       Text('小双（医疗版）', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold))
     ],

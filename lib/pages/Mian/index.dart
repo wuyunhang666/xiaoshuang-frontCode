@@ -11,6 +11,7 @@ class MainPage extends StatefulWidget {
 }
 
 class _MainPageState extends State<MainPage> {
+
   final List<Map<String,String>> _typelist = [
     {
       'icon':'lib/assets/ic_public_home_normal.png',

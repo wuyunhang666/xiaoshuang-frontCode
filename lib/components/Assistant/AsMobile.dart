@@ -30,7 +30,7 @@ Widget getSidebar(){
   return Row(
     mainAxisAlignment: MainAxisAlignment.spaceBetween,
     children: [
-      Image.asset('assets/images/logo.png', width: 40, height: 40),
+      Image.asset('lib/assets/logo.png', width: 40, height: 40),
       SizedBox(width: 10),
       const Text('小双（医疗版）', style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold))
     ],
